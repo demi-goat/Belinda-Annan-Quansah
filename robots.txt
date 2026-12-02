@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://belinda-annan-quansah.onrender.com/sitemap.xml
